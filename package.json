@@ -1,0 +1,33 @@
+{
+  "name": "discord-tts-japanese-lite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "軽量な日本語読み上げ用の Discord Bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ichi-no-se/discord-tts-japanese-lite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ichi-no-se/discord-tts-japanese-lite/issues"
+  },
+  "homepage": "https://github.com/ichi-no-se/discord-tts-japanese-lite#readme",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  }
+}

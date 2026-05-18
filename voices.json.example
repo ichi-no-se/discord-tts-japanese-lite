@@ -1,0 +1,15 @@
+{
+	"dicpath": "/var/lib/mecab/dic/open-jtalk/naist-jdic",
+	"models": [
+		{
+			"id": "mei_normal",
+			"name": "メイ（普通）",
+			"path": "./voices/mei_normal.htsvoice"
+		},
+		{
+			"id": "takumi_normal",
+			"name": "タクミ（普通）",
+			"path": "./voices/takumi_normal.htsvoice"
+		}
+	]
+}
