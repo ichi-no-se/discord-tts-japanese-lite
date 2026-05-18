@@ -22,7 +22,7 @@ sudo apt install npm ffmpeg open-jtalk open-jtalk-mecab-naist-jdic -y
 1. リポジトリのクローンと依存関係のインストール
 
 ```bash
-git clone [https://github.com/ichi-no-se/discord-tts-japanese-lite.git](https://github.com/ichi-no-se/discord-tts-japanese-lite.git)
+git clone https://github.com/ichi-no-se/discord-tts-japanese-lite.git
 cd discord-tts-japanese-lite
 npm install
 ```
